@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olho no Carro | ONC Soluções em Tecnologia da Informação – Barueri/SP</title>
+  <meta name="description" content="ONC Soluções em Tecnologia da Informação: desenvolvimento e licenciamento de software em Barueri (Alphaville), SP. Soluções digitais seguras, escaláveis e com suporte especializado.">
+  <meta name="keywords" content="desenvolvimento de software, licenciamento de software, tecnologia da informação, Barueri, Alphaville, software como serviço, SaaS, Olho no Carro">
+  <meta name="author" content="Onc Soluções em Tecnologia da Informação LTDA">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#5b3df5">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Olho no Carro | ONC Soluções em Tecnologia da Informação">
+  <meta property="og:description" content="Desenvolvimento e licenciamento de software com tecnologia, segurança e suporte.">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Onc Soluções em Tecnologia da Informação LTDA",
+    "alternateName": "Olho no Carro",
+    "taxID": "50.656.367/0001-36",
+    "email": "contato@olhonocarro.com.br",
+    "telephone": "+55-11-2222-1119",
+    "foundingDate": "2023-05-12",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alameda Mamoré, 687, Andar 4, Conj 404, Sala 135",
+      "addressLocality": "Barueri",
+      "addressRegion": "SP",
+      "postalCode": "06454-040",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Barra de progresso de rolagem -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Topo informativo -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <a href="tel:+551122221119"><i class="fa-solid fa-phone-volume"></i> (11) 2222-1119</a>
+      <a href="mailto:contato@olhonocarro.com.br"><i class="fa-solid fa-envelope"></i> contato@olhonocarro.com.br</a>
+      <span class="topbar__loc"><i class="fa-solid fa-location-dot"></i> Alphaville – Barueri/SP</span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Olho no Carro – ONC Soluções">
+        <span class="logo__icon"><i class="fa-solid fa-eye"></i></span>
+        <span class="logo__text">Olho no <strong>Carro</strong><small>ONC Soluções em TI</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link active">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#processo" class="nav__link">Processo</a></li>
+          <li><a href="#empresa" class="nav__link">A Empresa</a></li>
+          <li><a href="#faq" class="nav__link">Dúvidas</a></li>
+          <li><a href="#privacidade" class="nav__link">Privacidade</a></li>
+          <li><a href="#contato" class="btn btn--small btn--accent">Fale conosco</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><i class="fa-solid fa-bolt"></i> Tecnologia que gera resultado</span>
+          <h1>Software sob medida para <span class="gradient-text">acelerar o seu negócio</span></h1>
+          <p class="hero__text">A <strong>ONC Soluções em Tecnologia da Informação</strong> desenvolve e licencia programas de computador com foco em desempenho, segurança e uma excelente experiência de uso. Do planejamento ao suporte, estamos ao seu lado.</p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary"><i class="fa-solid fa-rocket"></i> Solicitar contato</a>
+            <a href="#servicos" class="btn btn--outline"><i class="fa-solid fa-layer-group"></i> Conhecer serviços</a>
+          </div>
+          <ul class="hero__checks">
+            <li><i class="fa-solid fa-circle-check"></i> Atendimento humanizado</li>
+            <li><i class="fa-solid fa-circle-check"></i> Segurança e LGPD</li>
+            <li><i class="fa-solid fa-circle-check"></i> Suporte especializado</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="mockup">
+            <div class="mockup__bar"><span></span><span></span><span></span></div>
+            <div class="mockup__body">
+              <div class="mockup__row mockup__row--head"><i class="fa-solid fa-chart-line"></i> Painel de desempenho</div>
+              <div class="mockup__chart">
+                <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span>
+                <span style="--h:85%"></span><span style="--h:70%"></span><span style="--h:95%"></span>
+              </div>
+              <div class="mockup__cards">
+                <div><i class="fa-solid fa-users"></i><b>+98%</b><small>Satisfação</small></div>
+                <div><i class="fa-solid fa-gauge-high"></i><b>24/7</b><small>Disponível</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-icon float-icon--1"><i class="fa-solid fa-code"></i></div>
+          <div class="float-icon float-icon--2"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="float-icon float-icon--3"><i class="fa-solid fa-cloud"></i></div>
+          <div class="float-icon float-icon--4"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat">
+          <i class="fa-solid fa-calendar-check"></i>
+          <strong class="counter" id="anosEmpresa" data-target="3">0</strong>
+          <span>Anos de atuação</span>
+        </div>
+        <div class="stat">
+          <i class="fa-solid fa-diagram-project"></i>
+          <strong class="counter" data-target="6">0</strong>
+          <span>Frentes de serviço</span>
+        </div>
+        <div class="stat">
+          <i class="fa-solid fa-headset"></i>
+          <strong class="counter" data-target="24" data-suffix="/7">0</strong>
+          <span>Monitoramento e suporte</span>
+        </div>
+        <div class="stat">
+          <i class="fa-solid fa-lock"></i>
+          <strong class="counter" data-target="100" data-suffix="%">0</strong>
+          <span>Compromisso com a LGPD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__media">
+          <div class="about__card about__card--main">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Desenvolvimento e licenciamento de software</h3>
+            <p>Atividade principal registrada: CNAE 62.03-1-00.</p>
+          </div>
+          <div class="about__card about__card--float">
+            <i class="fa-solid fa-award"></i>
+            <span>Empresa constituída em <b>12/05/2023</b></span>
+          </div>
+        </div>
+        <div class="about__content">
+          <span class="eyebrow">Sobre nós</span>
+          <h2 class="section__title">Tecnologia com propósito, inovação com responsabilidade</h2>
+          <p>A <strong>Onc Soluções em Tecnologia da Informação LTDA</strong> é uma sociedade empresária limitada sediada em Alphaville, Barueri (SP), um dos principais polos empresariais e tecnológicos do Brasil. Atuamos no desenvolvimento e licenciamento de programas de computador, entregando produtos digitais confiáveis para empresas e pessoas que buscam eficiência.</p>
+          <p>Nosso trabalho une boas práticas de engenharia de software, design centrado no usuário e atenção rigorosa à proteção de dados, para que cada solução seja útil, segura e preparada para crescer.</p>
+          <div class="mvv">
+            <div class="mvv__item"><i class="fa-solid fa-bullseye"></i><div><h4>Missão</h4><p>Transformar ideias em software de qualidade que simplifique processos e gere valor real.</p></div></div>
+            <div class="mvv__item"><i class="fa-solid fa-binoculars"></i><div><h4>Visão</h4><p>Ser referência em soluções digitais inovadoras, seguras e fáceis de usar.</p></div></div>
+            <div class="mvv__item"><i class="fa-solid fa-handshake-angle"></i><div><h4>Valores</h4><p>Transparência, ética, inovação contínua, foco no cliente e respeito à privacidade.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section section--tint" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">O que fazemos</span>
+          <h2 class="section__title">Soluções completas em tecnologia</h2>
+          <p class="section__subtitle">Cobrimos todo o ciclo de vida do software: da ideia ao suporte contínuo.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card card--c1">
+            <div class="card__icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Desenvolvimento de Software</h3>
+            <p>Criação de sistemas web e aplicações modernas, com arquitetura limpa, código de qualidade e foco em desempenho.</p>
+            <ul><li>Sistemas web e plataformas</li><li>APIs e integrações</li><li>Painéis administrativos</li></ul>
+          </article>
+          <article class="card card--c2">
+            <div class="card__icon"><i class="fa-solid fa-key"></i></div>
+            <h3>Licenciamento de Programas</h3>
+            <p>Disponibilizamos programas de computador não customizáveis por meio de licenças de uso claras e flexíveis.</p>
+            <ul><li>Licenças de uso</li><li>Atualizações contínuas</li><li>Termos transparentes</li></ul>
+          </article>
+          <article class="card card--c3">
+            <div class="card__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Aplicativos Mobile</h3>
+            <p>Experiências fluidas para smartphones e tablets, pensadas para engajar e facilitar o dia a dia do usuário.</p>
+            <ul><li>Android e iOS</li><li>Interface intuitiva</li><li>Notificações inteligentes</li></ul>
+          </article>
+          <article class="card card--c4">
+            <div class="card__icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud e Infraestrutura</h3>
+            <p>Hospedagem, escalabilidade e monitoramento em nuvem para manter seus sistemas sempre disponíveis.</p>
+            <ul><li>Alta disponibilidade</li><li>Backups automatizados</li><li>Monitoramento 24/7</li></ul>
+          </article>
+          <article class="card card--c5">
+            <div class="card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Segurança e Privacidade</h3>
+            <p>Proteção de dados em todas as camadas, com práticas alinhadas à Lei Geral de Proteção de Dados (LGPD).</p>
+            <ul><li>Criptografia de dados</li><li>Controle de acesso</li><li>Adequação à LGPD</li></ul>
+          </article>
+          <article class="card card--c6">
+            <div class="card__icon"><i class="fa-solid fa-headset"></i></div>
+            <h3>Suporte e Consultoria</h3>
+            <p>Equipe pronta para orientar, resolver problemas e apoiar a evolução tecnológica do seu negócio.</p>
+            <ul><li>Atendimento ágil</li><li>Consultoria técnica</li><li>Treinamento de uso</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section" id="diferenciais">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Por que a ONC</span>
+          <h2 class="section__title">Diferenciais que fazem diferença</h2>
+          <p class="section__subtitle">Clique nos itens para saber mais sobre cada diferencial.</p>
+        </div>
+
+        <div class="features">
+          <button class="feature" data-feature="0">
+            <span class="feature__icon"><i class="fa-solid fa-gauge-high"></i></span>
+            <span class="feature__name">Alto desempenho</span>
+          </button>
+          <button class="feature" data-feature="1">
+            <span class="feature__icon"><i class="fa-solid fa-lock"></i></span>
+            <span class="feature__name">Segurança de ponta</span>
+          </button>
+          <button class="feature" data-feature="2">
+            <span class="feature__icon"><i class="fa-solid fa-expand"></i></span>
+            <span class="feature__name">Escalabilidade</span>
+          </button>
+          <button class="feature" data-feature="3">
+            <span class="feature__icon"><i class="fa-solid fa-palette"></i></span>
+            <span class="feature__name">Design moderno</span>
+          </button>
+          <button class="feature" data-feature="4">
+            <span class="feature__icon"><i class="fa-solid fa-comments"></i></span>
+            <span class="feature__name">Atendimento próximo</span>
+          </button>
+          <button class="feature" data-feature="5">
+            <span class="feature__icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+            <span class="feature__name">Evolução contínua</span>
+          </button>
+        </div>
+
+        <div class="feature-panel" id="featurePanel" aria-live="polite">
+          <div class="feature-panel__icon" id="featurePanelIcon"><i class="fa-solid fa-gauge-high"></i></div>
+          <div>
+            <h3 id="featurePanelTitle">Alto desempenho</h3>
+            <p id="featurePanelText">Aplicações otimizadas para responder rápido, mesmo com grande volume de acessos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="section section--dark" id="processo">
+      <div class="container">
+        <div class="section__head section__head--light">
+          <span class="eyebrow eyebrow--light">Como trabalhamos</span>
+          <h2 class="section__title">Do primeiro contato à entrega</h2>
+          <p class="section__subtitle">Um processo claro, transparente e orientado a resultados.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="step">
+            <div class="step__num">1</div>
+            <div class="step__icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>Descoberta</h3>
+            <p>Entendemos seus objetivos, desafios e público para definir o caminho ideal.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">2</div>
+            <div class="step__icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>Planejamento</h3>
+            <p>Escopo, cronograma e arquitetura definidos com clareza e alinhamento.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">3</div>
+            <div class="step__icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Desenvolvimento</h3>
+            <p>Entregas incrementais, com testes e validações constantes de qualidade.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">4</div>
+            <div class="step__icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Lançamento</h3>
+            <p>Publicação segura, com acompanhamento próximo nos primeiros dias.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">5</div>
+            <div class="step__icon"><i class="fa-solid fa-life-ring"></i></div>
+            <h3>Suporte</h3>
+            <p>Manutenção, melhorias e atendimento contínuo para você evoluir sempre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Stack tecnológico</span>
+          <h2 class="section__title">Ferramentas modernas e confiáveis</h2>
+        </div>
+        <div class="tech">
+          <span class="tech__item"><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span class="tech__item"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span class="tech__item"><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span class="tech__item"><i class="fa-brands fa-node-js"></i> Node.js</span>
+          <span class="tech__item"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tech__item"><i class="fa-brands fa-react"></i> React</span>
+          <span class="tech__item"><i class="fa-brands fa-php"></i> PHP</span>
+          <span class="tech__item"><i class="fa-solid fa-database"></i> Bancos de dados</span>
+          <span class="tech__item"><i class="fa-brands fa-aws"></i> Nuvem</span>
+          <span class="tech__item"><i class="fa-brands fa-android"></i> Android</span>
+          <span class="tech__item"><i class="fa-brands fa-apple"></i> iOS</span>
+          <span class="tech__item"><i class="fa-brands fa-git-alt"></i> Git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- A EMPRESA / DADOS CADASTRAIS -->
+    <section class="section section--tint" id="empresa">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Transparência</span>
+          <h2 class="section__title">Dados da empresa</h2>
+          <p class="section__subtitle">Informações cadastrais públicas para sua tranquilidade e segurança.</p>
+        </div>
+
+        <div class="company">
+          <div class="company__item"><i class="fa-solid fa-building"></i><div><small>Razão Social</small><strong>Onc Soluções em Tecnologia da Informação LTDA</strong></div></div>
+          <div class="company__item"><i class="fa-solid fa-id-card"></i><div><small>CNPJ</small><strong>50.656.367/0001-36</strong></div></div>
+          <div class="company__item"><i class="fa-solid fa-file-invoice"></i><div><small>Inscrição Estadual (SP)</small><strong>120.859.754.116</strong></div></div>
+          <div class="company__item"><i class="fa-solid fa-calendar-days"></i><div><small>Data de abertura</small><strong>12/05/2023 · <span id="tempoEmpresa">—</span></strong></div></div>
+          <div class="company__item"><i class="fa-solid fa-scale-balanced"></i><div><small>Natureza jurídica</small><strong>Sociedade Empresária Limitada</strong></div></div>
+          <div class="company__item"><i class="fa-solid fa-chart-pie"></i><div><small>Porte</small><strong>Sem enquadramento</strong></div></div>
+          <div class="company__item company__item--wide"><i class="fa-solid fa-laptop-code"></i><div><small>Atividade principal (CNAE)</small><strong>62.03-1-00 – Desenvolvimento e licenciamento de programas de computador não customizáveis</strong></div></div>
+          <div class="company__item company__item--wide"><i class="fa-solid fa-map-location-dot"></i><div><small>Endereço</small><strong>Alameda Mamoré, 687 – Andar 4, Conj 404, Sala 135<br>Alphaville Centro Industrial e Empresarial/Alphaville – Barueri/SP – CEP 06454-040</strong></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2 class="section__title">Perguntas e respostas</h2>
+        </div>
+
+        <div class="faq">
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>O que a ONC Soluções faz?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Somos uma empresa de tecnologia da informação voltada ao desenvolvimento e licenciamento de programas de computador, além de serviços de suporte e consultoria relacionados.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>Onde a empresa está localizada?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Nossa sede fica em Alphaville, Barueri (SP), na Alameda Mamoré, 687, Andar 4, Conjunto 404, Sala 135, CEP 06454-040.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>Como entro em contato?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Você pode ligar para (11) 2222-1119, escrever para contato@olhonocarro.com.br ou usar o formulário desta página. Respondemos o mais rápido possível em dias úteis.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>Meus dados pessoais estão seguros?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Sim. Tratamos dados pessoais em conformidade com a LGPD, adotando medidas técnicas e administrativas de proteção. Consulte nossa Política de Privacidade completa nesta página.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>Como exerço meus direitos de titular de dados?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Envie sua solicitação para contato@olhonocarro.com.br informando seu nome e o direito que deseja exercer (acesso, correção, exclusão, portabilidade, entre outros). Responderemos dentro dos prazos legais.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false"><span>O site usa cookies?</span><i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq__a"><p>Sim. Utilizamos cookies essenciais e, mediante seu consentimento, cookies de desempenho e publicidade. Você pode gerenciar suas preferências a qualquer momento pelo botão de cookies no rodapé.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section--gradient" id="contato">
+      <div class="container contact">
+        <div class="contact__info">
+          <span class="eyebrow eyebrow--light">Contato</span>
+          <h2 class="section__title section__title--light">Vamos conversar sobre o seu projeto?</h2>
+          <p>Fale com nossa equipe e descubra como a tecnologia pode impulsionar seus resultados.</p>
+
+          <ul class="contact__list">
+            <li><span class="ci"><i class="fa-solid fa-phone"></i></span><div><small>Telefone</small><a href="tel:+551122221119">(11) 2222-1119</a></div></li>
+            <li><span class="ci"><i class="fa-solid fa-envelope"></i></span><div><small>E-mail</small><a href="mailto:contato@olhonocarro.com.br">contato@olhonocarro.com.br</a></div></li>
+            <li><span class="ci"><i class="fa-solid fa-location-dot"></i></span><div><small>Endereço</small><span>Alameda Mamoré, 687 – Andar 4, Conj 404, Sala 135<br>Alphaville, Barueri/SP – CEP 06454-040</span></div></li>
+            <li><span class="ci"><i class="fa-solid fa-clock"></i></span><div><small>Atendimento</small><span>Segunda a sexta, em horário comercial</span></div></li>
+          </ul>
+
+          <a class="btn btn--light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Alameda+Mamor%C3%A9+687+Barueri+SP"><i class="fa-solid fa-diamond-turn-right"></i> Ver no mapa</a>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <h3><i class="fa-solid fa-paper-plane"></i> Envie sua mensagem</h3>
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(11) 90000-0000">
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione…</option>
+              <option>Desenvolvimento de software</option>
+              <option>Licenciamento de programas</option>
+              <option>Suporte e consultoria</option>
+              <option>Privacidade e dados pessoais</option>
+              <option>Outro assunto</option>
+            </select>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+            <small class="error"></small>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="aceite" required>
+            <span>Li e concordo com a <a href="#privacidade">Política de Privacidade</a> e autorizo o uso dos meus dados para retorno deste contato.</span>
+          </label>
+          <small class="error" id="aceiteError"></small>
+          <button type="submit" class="btn btn--primary btn--block"><i class="fa-solid fa-paper-plane"></i> Enviar mensagem</button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- POLÍTICA DE PRIVACIDADE -->
+    <section class="section section--privacy" id="privacidade">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="eyebrow"><i class="fa-solid fa-user-shield"></i> Privacidade e transparência</span>
+          <h2 class="section__title">Política de Privacidade</h2>
+          <p class="section__subtitle">Última atualização: <span id="dataAtualizacao">30/11/2026</span> · Em conformidade com a Lei nº 13.709/2018 (LGPD) e o Marco Civil da Internet (Lei nº 12.965/2014).</p>
+        </div>
+
+        <div class="privacy-tools">
+          <input type="search" id="privacySearch" placeholder="Buscar na política (ex.: cookies, direitos, Google Ads)…" aria-label="Buscar na política de privacidade">
+          <div class="privacy-tools__btns">
+            <button type="button" class="btn btn--small btn--outline-dark" id="expandAll"><i class="fa-solid fa-angles-down"></i> Expandir tudo</button>
+            <button type="button" class="btn btn--small btn--outline-dark" id="collapseAll"><i class="fa-solid fa-angles-up"></i> Recolher tudo</button>
+          </div>
+        </div>
+
+        <div class="privacy" id="privacyList">
+
+          <details class="policy" open>
+            <summary><span class="policy__icon"><i class="fa-solid fa-circle-info"></i></span> 1. Introdução e quem somos</summary>
+            <div class="policy__body">
+              <p>Esta Política de Privacidade explica, de forma clara e transparente, como a <strong>Onc Soluções em Tecnologia da Informação LTDA</strong>, nome empresarial inscrito no CNPJ sob o nº <strong>50.656.367/0001-36</strong>, com sede na Alameda Mamoré, 687, Andar 4, Conjunto 404, Sala 135, Alphaville, Barueri/SP, CEP 06454-040 (“<strong>ONC</strong>”, “<strong>nós</strong>”), coleta, utiliza, armazena, compartilha e protege os dados pessoais de quem acessa este site, entra em contato conosco ou utiliza nossos serviços (“<strong>você</strong>” ou “<strong>titular</strong>”).</p>
+              <p>Ao navegar por este site, você declara ter lido e compreendido esta Política. Se você não concordar com algum ponto, recomendamos que interrompa o uso do site e nos procure para esclarecimentos.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-scale-balanced"></i></span> 2. Papéis na proteção de dados (Controlador e Encarregado)</summary>
+            <div class="policy__body">
+              <p>Para as informações coletadas diretamente por este site, a ONC atua como <strong>Controladora</strong> dos dados pessoais, ou seja, é quem toma as decisões sobre o tratamento. Quando fornecemos software a clientes que inserem dados de terceiros em suas próprias bases, a ONC poderá atuar como <strong>Operadora</strong>, tratando os dados conforme as instruções do cliente controlador.</p>
+              <p>Para dúvidas, solicitações e exercício de direitos, o canal oficial de comunicação com o Encarregado pelo Tratamento de Dados Pessoais (DPO) é o e-mail <a href="mailto:contato@olhonocarro.com.br">contato@olhonocarro.com.br</a>, indicando no assunto “Privacidade e dados pessoais”.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-database"></i></span> 3. Quais dados coletamos</summary>
+            <div class="policy__body">
+              <p>Coletamos apenas os dados necessários para as finalidades descritas nesta Política. Eles podem ser de três origens:</p>
+              <h4>3.1. Dados fornecidos por você</h4>
+              <ul>
+                <li><strong>Dados de identificação e contato:</strong> nome, e-mail, telefone e empresa, quando você preenche o formulário, envia e-mail ou liga para nós.</li>
+                <li><strong>Conteúdo da mensagem:</strong> assunto e informações que você decidir nos enviar.</li>
+              </ul>
+              <h4>3.2. Dados coletados automaticamente</h4>
+              <ul>
+                <li><strong>Dados de navegação:</strong> endereço IP, data e hora de acesso, páginas visitadas, tempo de permanência, origem do acesso (por exemplo, busca ou anúncio) e ações realizadas no site.</li>
+                <li><strong>Dados do dispositivo:</strong> tipo de dispositivo, sistema operacional, navegador, idioma, resolução de tela e identificadores de cookies.</li>
+                <li><strong>Localização aproximada:</strong> inferida a partir do endereço IP (cidade/região), sem rastreamento preciso.</li>
+              </ul>
+              <h4>3.3. Dados de terceiros</h4>
+              <ul>
+                <li>Informações estatísticas e de campanhas fornecidas por plataformas de análise e publicidade, como Google Analytics e Google Ads, sempre de forma agregada ou pseudonimizada quando possível.</li>
+              </ul>
+              <p>Não solicitamos dados pessoais sensíveis (como origem racial, saúde, convicção religiosa ou biometria) por meio deste site. Pedimos que não os envie em formulários ou mensagens.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-bullseye"></i></span> 4. Para que usamos seus dados (finalidades)</summary>
+            <div class="policy__body">
+              <ul>
+                <li><strong>Responder solicitações</strong> enviadas por formulário, e-mail ou telefone, incluindo propostas e esclarecimentos sobre nossos serviços.</li>
+                <li><strong>Prestar e aprimorar nossos serviços</strong>, garantindo o funcionamento, a segurança e a usabilidade do site.</li>
+                <li><strong>Realizar análises estatísticas</strong> para entender como o site é utilizado e melhorar conteúdo e desempenho.</li>
+                <li><strong>Medir e otimizar campanhas de publicidade</strong>, inclusive no Google Ads, e exibir anúncios mais relevantes (quando você consentir).</li>
+                <li><strong>Prevenir fraudes, abusos e incidentes de segurança</strong>, protegendo você e a ONC.</li>
+                <li><strong>Cumprir obrigações legais e regulatórias</strong>, bem como exercer direitos em processos judiciais, administrativos ou arbitrais.</li>
+                <li><strong>Comunicar novidades e conteúdos</strong> sobre nossos produtos, somente com base no seu consentimento ou interesse legítimo, com possibilidade de cancelamento a qualquer momento.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-gavel"></i></span> 5. Bases legais para o tratamento</summary>
+            <div class="policy__body">
+              <p>Tratamos dados pessoais apenas quando há fundamento legal previsto no art. 7º da LGPD, em especial:</p>
+              <ul>
+                <li><strong>Consentimento</strong> (art. 7º, I): para cookies não essenciais, de análise e publicidade, e para comunicações de marketing.</li>
+                <li><strong>Execução de contrato ou procedimentos preliminares</strong> (art. 7º, V): para responder a pedidos de orçamento e prestar serviços contratados.</li>
+                <li><strong>Cumprimento de obrigação legal ou regulatória</strong> (art. 7º, II): como a guarda de registros de acesso, conforme o Marco Civil da Internet.</li>
+                <li><strong>Legítimo interesse</strong> (art. 7º, IX): para segurança do site, prevenção a fraudes e melhoria dos serviços, sempre respeitando seus direitos e expectativas.</li>
+                <li><strong>Exercício regular de direitos</strong> (art. 7º, VI): em eventuais processos judiciais, administrativos ou arbitrais.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-cookie-bite"></i></span> 6. Cookies e tecnologias semelhantes</summary>
+            <div class="policy__body">
+              <p>Cookies são pequenos arquivos armazenados no seu navegador que ajudam o site a funcionar e a lembrar suas preferências. Utilizamos as seguintes categorias:</p>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Categoria</th><th>Finalidade</th><th>Consentimento</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Essenciais</strong></td><td>Segurança, funcionamento do site e registro das suas preferências de cookies.</td><td>Não exigido</td></tr>
+                    <tr><td><strong>Desempenho / Análise</strong></td><td>Estatísticas de uso (como Google Analytics) para aprimorar páginas e conteúdo.</td><td>Exigido</td></tr>
+                    <tr><td><strong>Publicidade / Marketing</strong></td><td>Mensuração de conversões, remarketing e exibição de anúncios relevantes (como Google Ads).</td><td>Exigido</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Você pode aceitar, recusar ou personalizar os cookies a qualquer momento pelo botão <strong>“Preferências de cookies”</strong> no rodapé do site. Também é possível bloquear ou excluir cookies nas configurações do seu navegador; nesse caso, algumas funcionalidades podem ser afetadas.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-brands fa-google"></i></span> 7. Publicidade, Google Ads e remarketing</summary>
+            <div class="policy__body">
+              <p>Este site pode utilizar serviços de publicidade e análise do Google, como <strong>Google Ads</strong>, <strong>Google Analytics</strong> e o <strong>Google Tag Manager</strong>, que podem usar cookies e identificadores para mensurar resultados e exibir anúncios.</p>
+              <ul>
+                <li><strong>Remarketing:</strong> fornecedores terceirizados, inclusive o Google, podem exibir anúncios da ONC em outros sites que você visite, com base no seu acesso ao nosso site.</li>
+                <li><strong>Medição de conversões:</strong> utilizamos tags para saber quais anúncios levaram a contatos e solicitações, de forma agregada.</li>
+                <li><strong>Sem dados sensíveis:</strong> não utilizamos categorias sensíveis para segmentação de anúncios e respeitamos as políticas de publicidade do Google.</li>
+                <li><strong>Seu controle:</strong> você pode gerenciar ou desativar a personalização de anúncios em <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> e instalar o <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">complemento de desativação do Google Analytics</a>. Para saber como o Google utiliza dados, consulte a <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">página oficial do Google</a>.</li>
+                <li>Você também pode optar por não receber publicidade baseada em interesses em <a href="https://optout.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info/choices</a> e <a href="https://www.youronlinechoices.com" target="_blank" rel="noopener noreferrer">youronlinechoices.com</a>.</li>
+              </ul>
+              <p>Os anúncios exibidos por meio de nossas campanhas respeitam esta Política e a sua escolha de consentimento de cookies.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-share-nodes"></i></span> 8. Compartilhamento de dados</summary>
+            <div class="policy__body">
+              <p>A ONC <strong>não vende dados pessoais</strong>. Podemos compartilhá-los somente quando necessário e dentro dos limites da lei, com:</p>
+              <ul>
+                <li><strong>Prestadores de serviços e fornecedores</strong> que nos apoiam (hospedagem, infraestrutura em nuvem, e-mail, atendimento, análise de dados e publicidade), vinculados a obrigações de confidencialidade e segurança.</li>
+                <li><strong>Plataformas de análise e publicidade</strong>, como Google, nos termos da Seção 7.</li>
+                <li><strong>Autoridades públicas</strong>, mediante ordem judicial, requisição legal ou para cumprimento de obrigação regulatória.</li>
+                <li><strong>Assessores profissionais</strong> (jurídicos, contábeis e de auditoria), sob sigilo.</li>
+                <li><strong>Operações societárias</strong>, como fusão ou aquisição, com garantia de continuidade da proteção dos seus dados.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-earth-americas"></i></span> 9. Transferência internacional de dados</summary>
+            <div class="policy__body">
+              <p>Alguns fornecedores, como serviços de nuvem, análise e publicidade, podem armazenar ou processar dados em servidores localizados fora do Brasil. Nesses casos, a transferência é feita com base nas hipóteses do art. 33 da LGPD, adotando salvaguardas adequadas, como cláusulas contratuais e fornecedores que garantam nível de proteção compatível com a legislação brasileira.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-hourglass-half"></i></span> 10. Por quanto tempo guardamos seus dados</summary>
+            <div class="policy__body">
+              <p>Mantemos os dados pessoais apenas pelo tempo necessário para cumprir as finalidades desta Política, respeitando prazos legais e regulatórios:</p>
+              <ul>
+                <li><strong>Dados de contato e mensagens:</strong> enquanto durar a relação ou o atendimento, e por até 5 (cinco) anos após o encerramento para fins de defesa de direitos, salvo se você solicitar a exclusão antes e não houver obrigação de guarda.</li>
+                <li><strong>Registros de acesso à aplicação:</strong> por, no mínimo, 6 (seis) meses, conforme o art. 15 do Marco Civil da Internet.</li>
+                <li><strong>Cookies:</strong> conforme o prazo de cada cookie, geralmente de sessão até 24 meses.</li>
+              </ul>
+              <p>Encerrado o prazo, os dados são excluídos ou anonimizados de forma segura.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-shield-halved"></i></span> 11. Como protegemos seus dados (segurança)</summary>
+            <div class="policy__body">
+              <p>Adotamos medidas técnicas e administrativas razoáveis para proteger os dados contra acessos não autorizados, perda, alteração, divulgação ou destruição, incluindo:</p>
+              <ul>
+                <li>Comunicação protegida por criptografia (HTTPS/TLS);</li>
+                <li>Controle de acesso restrito, baseado no princípio do menor privilégio;</li>
+                <li>Backups periódicos e monitoramento de sistemas;</li>
+                <li>Atualizações e correções de segurança regulares;</li>
+                <li>Treinamento e compromisso de confidencialidade da equipe;</li>
+                <li>Plano de resposta a incidentes, com comunicação à ANPD e aos titulares quando exigido por lei.</li>
+              </ul>
+              <p>Nenhum sistema é totalmente imune a riscos. Se você suspeitar de qualquer uso indevido, avise-nos imediatamente pelo e-mail de contato.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-user-check"></i></span> 12. Seus direitos como titular</summary>
+            <div class="policy__body">
+              <p>De acordo com o art. 18 da LGPD, você pode solicitar, a qualquer momento e gratuitamente:</p>
+              <ul class="rights">
+                <li><i class="fa-solid fa-check"></i> Confirmação da existência de tratamento;</li>
+                <li><i class="fa-solid fa-check"></i> Acesso aos seus dados;</li>
+                <li><i class="fa-solid fa-check"></i> Correção de dados incompletos, inexatos ou desatualizados;</li>
+                <li><i class="fa-solid fa-check"></i> Anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+                <li><i class="fa-solid fa-check"></i> Portabilidade a outro fornecedor, mediante requisição expressa;</li>
+                <li><i class="fa-solid fa-check"></i> Eliminação dos dados tratados com base no consentimento;</li>
+                <li><i class="fa-solid fa-check"></i> Informação sobre com quem compartilhamos seus dados;</li>
+                <li><i class="fa-solid fa-check"></i> Informação sobre a possibilidade de não fornecer consentimento e suas consequências;</li>
+                <li><i class="fa-solid fa-check"></i> Revogação do consentimento, a qualquer tempo;</li>
+                <li><i class="fa-solid fa-check"></i> Oposição a tratamento realizado com base em hipótese distinta do consentimento, em caso de descumprimento da lei;</li>
+                <li><i class="fa-solid fa-check"></i> Revisão de decisões tomadas unicamente com base em tratamento automatizado.</li>
+              </ul>
+              <p><strong>Como exercer:</strong> envie sua solicitação para <a href="mailto:contato@olhonocarro.com.br">contato@olhonocarro.com.br</a>, informando nome completo e o direito que deseja exercer. Podemos solicitar informações adicionais para confirmar sua identidade e proteger seus dados. Responderemos no prazo previsto em lei.</p>
+              <p>Você também pode apresentar reclamação à <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong> em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">gov.br/anpd</a>.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-child-reaching"></i></span> 13. Crianças e adolescentes</summary>
+            <div class="policy__body">
+              <p>Este site e nossos serviços são direcionados ao público adulto e empresarial. Não coletamos intencionalmente dados de crianças e adolescentes sem o consentimento específico de um dos pais ou responsável legal, conforme o art. 14 da LGPD. Se identificarmos tal coleta, os dados serão excluídos. Caso acredite que um menor nos enviou informações, entre em contato conosco.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-link"></i></span> 14. Links para sites de terceiros</summary>
+            <div class="policy__body">
+              <p>Nosso site pode conter links para páginas de terceiros, como mapas e plataformas de anúncios. Esses sites possuem políticas próprias e a ONC não se responsabiliza por suas práticas de privacidade. Recomendamos a leitura das respectivas políticas antes de fornecer qualquer dado.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-rotate"></i></span> 15. Alterações desta Política</summary>
+            <div class="policy__body">
+              <p>Podemos atualizar esta Política periodicamente para refletir mudanças legais, tecnológicas ou em nossos serviços. A data da última atualização está indicada no topo desta seção. Alterações relevantes serão destacadas no site. Recomendamos a consulta regular a este documento.</p>
+            </div>
+          </details>
+
+          <details class="policy">
+            <summary><span class="policy__icon"><i class="fa-solid fa-envelope-open-text"></i></span> 16. Contato e foro</summary>
+            <div class="policy__body">
+              <p>Em caso de dúvidas, sugestões ou solicitações sobre esta Política e o tratamento dos seus dados pessoais, fale conosco:</p>
+              <ul>
+                <li><strong>Empresa:</strong> Onc Soluções em Tecnologia da Informação LTDA – CNPJ 50.656.367/0001-36</li>
+                <li><strong>E-mail:</strong> <a href="mailto:contato@olhonocarro.com.br">contato@olhonocarro.com.br</a></li>
+                <li><strong>Telefone:</strong> <a href="tel:+551122221119">(11) 2222-1119</a></li>
+                <li><strong>Endereço:</strong> Alameda Mamoré, 687, Andar 4, Conj 404, Sala 135, Alphaville, Barueri/SP, CEP 06454-040</li>
+              </ul>
+              <p>Esta Política é regida pelas leis da República Federativa do Brasil. Fica eleito o foro da Comarca de Barueri/SP para dirimir eventuais controvérsias, ressalvado o direito do consumidor de ajuizar ação em seu domicílio, quando aplicável.</p>
+            </div>
+          </details>
+
+        </div>
+        <p class="no-results" id="noResults" hidden><i class="fa-solid fa-circle-exclamation"></i> Nenhum tópico encontrado para essa busca.</p>
+
+        <div class="privacy-cta">
+          <button type="button" class="btn btn--primary" id="openCookiePrefs"><i class="fa-solid fa-sliders"></i> Gerenciar preferências de cookies</button>
+          <a class="btn btn--outline-dark" href="mailto:contato@olhonocarro.com.br?subject=Privacidade%20e%20dados%20pessoais"><i class="fa-solid fa-envelope"></i> Falar sobre meus dados</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__brand">
+        <a href="#inicio" class="logo logo--light">
+          <span class="logo__icon"><i class="fa-solid fa-eye"></i></span>
+          <span class="logo__text">Olho no <strong>Carro</strong><small>ONC Soluções em TI</small></span>
+        </a>
+        <p>Desenvolvimento e licenciamento de programas de computador com qualidade, segurança e inovação.</p>
+        <div class="social">
+          <a href="mailto:contato@olhonocarro.com.br" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+551122221119" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Alameda+Mamor%C3%A9+687+Barueri+SP" target="_blank" rel="noopener" aria-label="Localização"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#processo">Como trabalhamos</a></li>
+          <li><a href="#faq">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#privacidade">Política de Privacidade</a></li>
+          <li><a href="#privacidade">Cookies</a></li>
+          <li><a href="#privacidade">Direitos do titular (LGPD)</a></li>
+          <li><button type="button" class="link-btn" id="footerCookieBtn"><i class="fa-solid fa-cookie-bite"></i> Preferências de cookies</button></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <ul class="footer__contact">
+          <li><i class="fa-solid fa-phone"></i> (11) 2222-1119</li>
+          <li><i class="fa-solid fa-envelope"></i> contato@olhonocarro.com.br</li>
+          <li><i class="fa-solid fa-location-dot"></i> Alameda Mamoré, 687 – Andar 4, Conj 404, Sala 135<br>Alphaville, Barueri/SP – 06454-040</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© <span id="anoAtual">2026</span> Onc Soluções em Tecnologia da Informação LTDA · CNPJ 50.656.367/0001-36 · IE (SP) 120.859.754.116 · Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Banner de cookies -->
+  <div class="cookie" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+    <div class="cookie__icon"><i class="fa-solid fa-cookie-bite"></i></div>
+    <div class="cookie__text">
+      <strong>Nós usamos cookies 🍪</strong>
+      <p>Utilizamos cookies essenciais para o funcionamento do site e, com seu consentimento, cookies de análise e publicidade para melhorar sua experiência. Saiba mais na <a href="#privacidade">Política de Privacidade</a>.</p>
+    </div>
+    <div class="cookie__actions">
+      <button type="button" class="btn btn--small btn--primary" id="cookieAccept">Aceitar todos</button>
+      <button type="button" class="btn btn--small btn--outline-dark" id="cookieCustom">Personalizar</button>
+      <button type="button" class="btn btn--small btn--ghost" id="cookieReject">Apenas essenciais</button>
+    </div>
+  </div>
+
+  <!-- Modal de preferências -->
+  <div class="modal" id="cookieModal" role="dialog" aria-modal="true" aria-labelledby="cookieModalTitle" hidden>
+    <div class="modal__box">
+      <button class="modal__close" id="cookieModalClose" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="cookieModalTitle"><i class="fa-solid fa-sliders"></i> Preferências de cookies</h3>
+      <p>Escolha quais categorias de cookies deseja permitir. Você pode alterar sua decisão quando quiser.</p>
+
+      <div class="toggle-row">
+        <div><strong>Essenciais</strong><small>Necessários para segurança e funcionamento. Sempre ativos.</small></div>
+        <label class="switch"><input type="checkbox" checked disabled><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <div><strong>Desempenho / Análise</strong><small>Estatísticas de uso para melhorar o site (ex.: Google Analytics).</small></div>
+        <label class="switch"><input type="checkbox" id="prefAnalytics"><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <div><strong>Publicidade / Marketing</strong><small>Mensuração de anúncios e remarketing (ex.: Google Ads).</small></div>
+        <label class="switch"><input type="checkbox" id="prefMarketing"><span class="slider"></span></label>
+      </div>
+
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="cookieSave"><i class="fa-solid fa-floppy-disk"></i> Salvar preferências</button>
+        <button type="button" class="btn btn--outline-dark" id="cookieAcceptAll">Aceitar todos</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Voltar ao topo -->
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
